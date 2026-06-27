@@ -13,7 +13,7 @@
 ### Current activities 
 - 👨‍💻 I am Not a Programmer
 - 🌱 I am currently learning JavaScript
-- 🎯 Play Genshin Impact With Me? ID 827837081
+- 🎯 Play Genshin Impact With Me? ID 847918607
 - 📧 My Business Email jeremypaskahsinaga@gmail.com
 - 💰 Donate For Me [Saweria](https://saweria.co/jerpasnggg) 
 
@@ -25,9 +25,8 @@
   <a href="https://www.instagram.com/jerpasnggg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/> 
   <a href="https://wa.me/qr/4AH2TDUY6A6LA1"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   <a href="https://t.me/jerpasnggg"><img src="https://img.shields.io/badge/Telegram-%230088cc.svg?&style=for-the-badge&logo=telegram&logoColor=white" /> <br>
-  <a href="https://www.youtube.com/@jerpasnggg"><img src="https://img.shields.io/badge/YouTube-Naze -ff0000?style=for-the-badge&logo=youtube&logoColor=ff0000&link=https://www.youtube.com/@jerpasnggg" /><br>
+  <a href="https://www.youtube.com/@jerpasnggg"><img src="https://img.shields.io/badge/YouTube-Varka -ff0000?style=for-the-badge&logo=youtube&logoColor=ff0000&link=https://www.youtube.com/@jerpasnggg" /><br>
   <a href="https://github.com/jeremypaskahsinaga-collab"><img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github" /> 
-  <a href="https://www.youtube.com/@jerpasnggg"><img src="https://img.shields.io/youtube/channel/subscribers/@jerpasngggstyle=social" /> <br>
   <a name=varka&label=VIEWS&style=flat-square&color=orange" />
 </p>
 
