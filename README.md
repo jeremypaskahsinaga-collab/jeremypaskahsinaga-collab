@@ -12,7 +12,7 @@
 
 ### Current activities 
 - 👨‍💻 I am Not a Programmer
-- 🌱 I am currently learning JavaScript
+- 🌱 I am currently learning JavaScript & HTML
 - 🎯 Play Genshin Impact With Me? ID 847918607
 - 📧 My Business Email jeremypaskahsinaga@gmail.com
 - 💰 Donate For Me [Saweria](https://saweria.co/jerpasnggg) 
